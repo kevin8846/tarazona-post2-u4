@@ -1,0 +1,10 @@
+body { font-family: Arial; padding: 20px; }
+
+.invalido { border: 2px solid red; }
+.valido { border: 2px solid green; }
+
+.msg-error { color: red; display: none; }
+.msg-error.visible { display: block; }
+
+.oculto { display: none; }
+.visible { display: block; color: green; font-weight: bold; }
