@@ -1,0 +1,41 @@
+# Registro de Usuario con Validación — Unidad 4
+
+Proyecto desarrollado para la materia **Programación Web** utilizando **HTML, CSS y JavaScript puro**.  
+La aplicación implementa un formulario de registro con validación completa del lado del cliente usando JavaScript y la Constraint Validation API del navegador.
+
+---
+
+##  Características
+
+Validación de formulario en tiempo real  
+Mensajes de error personalizados  
+Validación usando Constraint Validation API  
+Validación manual con expresiones regulares  
+Confirmación de contraseña  
+Indicador de fortaleza de contraseña  
+Retroalimentación visual por campo  
+Prevención del envío incorrecto del formulario  
+Uso de JavaScript ES6  
+
+---
+
+##  Tecnologías Utilizadas
+
+- HTML5
+- CSS3
+- JavaScript ES6
+- Visual Studio Code
+- Live Server
+- Git & GitHub
+
+---
+
+## Estructura del Proyecto
+
+```bash
+apellido-post2-u4/
+│
+├── index.html
+├── styles.css
+├── validacion.js
+└── README.md
